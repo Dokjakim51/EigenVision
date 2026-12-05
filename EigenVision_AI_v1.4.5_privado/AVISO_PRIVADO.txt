@@ -1,0 +1,1 @@
+EigenVision AI 1.4.5: este ZIP contiene 20 fotografias personales etiquetadas Yeilyn (13 entrenamiento y 7 evaluacion). Solo uso local; no subir a GitHub. Daniel y María son alias ficticios de los sujetos 0 y 1 de Olivetti; las fotos se preparan al iniciar.
